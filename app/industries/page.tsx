@@ -275,8 +275,8 @@ const faqs = [
     a: "The difference is depth. Our engineers are specialists in industrial safety and control systems. That is all we do, and it is where our entire knowledge base is concentrated."
   },
   {
-    q: "Are your engineers registered with ECSA?",
-    a: "Yes. Our engineering work is overseen by professionals registered with the Engineering Council of South Africa, providing assurance that work is conducted by qualified, accountable professionals."
+    q: "What professional registrations does Touch Teqniques hold?",
+    a: "We are registered with the SAQCC Fire Industry under registration number DGS15/0130, and our team holds demonstrated competence in functional safety and hazardous area classification. Where a project requires sign-off by a professionally registered person, we confirm that requirement during scoping."
   }
 ];
 

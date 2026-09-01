@@ -192,7 +192,6 @@ export default function Footer() {
               <h4 className="text-orange-500 font-black text-xs uppercase tracking-[0.3em]">Registrations</h4>
               <ul className="space-y-4 mb-8">
                 {[
-                  'ECSA Pr Tech Eng (Electrical)',
                   'SAQCC Fire Industry: DGS15/0130',
                   'B-BBEE Level 1 Contributor'
                 ].map((reg) => (

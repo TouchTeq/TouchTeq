@@ -72,8 +72,7 @@ const standards = [
   { code: "ATEX / IECEx", desc: "Hazardous Area Equipment Certification" },
   { code: "IEC 61439", desc: "Low Voltage Switchgear and Controlgear Assemblies" },
   { code: "SANS 10199", desc: "The Design and Erection of Overhead Power Lines" },
-  { code: "OHS Act", desc: "Electrical Machinery Regulations" },
-  { code: "ECSA", desc: "Engineering Council of South Africa (Pr Tech Eng registered)" }
+  { code: "OHS Act", desc: "Electrical Machinery Regulations" }
 ];
 
 const industries = [
@@ -87,8 +86,8 @@ const industries = [
 
 const whyChooseUs = [
   {
-    title: "ECSA Registered Professional",
-    desc: "Touch Teqniques Engineering is registered with the Engineering Council of South Africa as a Professional Technologist in Electrical Engineering. That registration carries legal accountability and professional responsibility for the work we do."
+    title: "Standards Applied Correctly",
+    desc: "We design and install to SANS 10142, IEC 60079, and IEC 61439, and we document the compliance. The standards are applied on site, not just cited in a proposal."
   },
   {
     title: "No Subcontractors",
@@ -110,8 +109,8 @@ const faqs = [
     a: "We handle industrial electrical engineering including power distribution, motor control, lighting, earthing, hazardous area installations, testing, and commissioning for industrial facilities."
   },
   {
-    q: "Are you registered with ECSA?",
-    a: "Yes. Touch Teqniques Engineering is registered with the Engineering Council of South Africa as a Professional Technologist in Electrical Engineering (Pr Tech Eng). This means our work carries the professional accountability required for industrial projects."
+    q: "What professional registrations do you hold?",
+    a: "We are registered with the SAQCC Fire Industry under registration number DGS15/0130. Our electrical work is carried out to SANS 10142, IEC 60079, and IEC 61439, with the test and compliance documentation to match. Where a project requires sign-off by a professionally registered person, we confirm that requirement during scoping and make sure it is met."
   },
   {
     q: "Can you work in hazardous areas?",
@@ -148,7 +147,7 @@ export default function ElectricalEngineeringPage() {
       />
       <ServiceJsonLd 
         name="Industrial Electrical Engineering"
-        description="Professional industrial electrical engineering services across Southern Africa. ECSA registered, handling power distribution, motor control, lighting, and hazardous area installations."
+        description="Professional industrial electrical engineering services across Southern Africa, handling power distribution, motor control, lighting, and hazardous area installations."
         url="https://www.touchteq.co.za/services/electrical-engineering"
         serviceType={[
           'Electrical Design', 
@@ -277,7 +276,7 @@ export default function ElectricalEngineeringPage() {
                 At Touch Teqniques Engineering, we handle industrial electrical work from design through to installation, testing, and handover. We focus on getting the fundamentals right. Proper cable sizing, correct protection coordination, practical earthing systems, and clear documentation that your maintenance team can actually use.
               </p>
               <p>
-                We are registered with ECSA as a Professional Technologist in Electrical Engineering. That means every project carries the accountability of a qualified professional, not a general contractor working outside their scope.
+                Industrial electrical work is what this discipline is built around for us. Every project carries the accountability of a specialist team working to SANS 10142 and the IEC 60079 series, not a general contractor working outside their scope.
               </p>
             </div>
           </div>

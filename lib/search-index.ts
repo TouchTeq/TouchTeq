@@ -22,10 +22,10 @@ export const searchIndex: SearchResult[] = [
   {
     id: 'about',
     title: 'About Us',
-    description: 'Engineer-led firm built on technical rigour, direct accountability, and completeness. ECSA registered, operating across Southern Africa.',
+    description: 'Engineer-led firm built on technical rigour, direct accountability, and completeness. Operating across Southern Africa.',
     category: 'Page',
     url: '/about',
-    keywords: 'about us ecsa registered principles disciplines approach credentials team engineers professional indemnity regional',
+    keywords: 'about us saqcc fire registered principles disciplines approach credentials team engineers professional indemnity regional',
   },
   {
     id: 'contact',

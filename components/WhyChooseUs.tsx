@@ -23,8 +23,8 @@ const reasons = [
   },
   {
     icon: FileBadge,
-    title: "Registered Professional Engineer",
-    description: "ECSA Pr Tech Eng (Electrical) and SAQCC Fire Industry registered. Every project is handled by a qualified professional."
+    title: "Registered and Accountable",
+    description: "SAQCC Fire Industry registered (DGS15/0130) and a Level 1 B-BBEE contributor. Every project is handled by a specialist team, not a general contractor."
   },
   {
     icon: Clock,

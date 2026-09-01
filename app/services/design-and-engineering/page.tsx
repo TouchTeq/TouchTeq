@@ -145,8 +145,8 @@ const whyChooseUs = [
     desc: "We handle electrical, C&I, and fire and gas design within a single team, eliminating interface problems that occur when separate consultancies work on different pieces of the same project."
   },
   {
-    title: "Professional and Legal Accountability",
-    desc: "Our engineering output is overseen by professionals registered with ECSA. When we sign off on a design, it carries professional accountability and legal responsibility."
+    title: "Direct Technical Accountability",
+    desc: "The engineer who produces a design owns it through to commissioning. When we sign off on a design, we carry responsibility for its technical content and its compliance with the applicable standards."
   },
   {
     title: "Documentation That Stands Up to Scrutiny",

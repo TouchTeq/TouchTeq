@@ -103,8 +103,8 @@ const approachSteps = [
 
 const credentials = [
   {
-    title: "ECSA Registration",
-    description: "Our engineering professionals are registered with the Engineering Council of South Africa as Professional Technologists (Pr Tech Eng) in Electrical Engineering."
+    title: "SAQCC Fire Registration",
+    description: "Registered with the South African Qualification and Certification Committee (Fire) Industry under registration number DGS15/0130."
   },
   {
     title: "Functional Safety Competence",
@@ -183,11 +183,11 @@ const advantages = [
 const faqs = [
   {
     q: "How long has Touch Teqniques Engineering been operating?",
-    a: "Touch Teqniques Engineering was founded in [year] with a specific focus on industrial fire and gas detection, control and instrumentation, and electrical engineering. Since our founding, we have built a portfolio of projects across multiple industries and countries in the Southern African region. Our team's collective experience in the industrial sector extends well beyond the age of the company itself."
+    a: "Touch Teqniques Engineering was founded in 2017 with a specific focus on industrial fire and gas detection, control and instrumentation, and electrical engineering. Since our founding, we have built a portfolio of projects across multiple industries and countries in the Southern African region. Our team's collective experience in the industrial sector extends well beyond the age of the company itself."
   },
   {
-    q: "Are your engineers registered with ECSA?",
-    a: "Yes. Our engineering work is overseen by professionals registered with the Engineering Council of South Africa. This registration provides our clients with the legal and technical assurance that the work is being conducted by qualified, competent individuals who meet the standards defined by the profession and who are held accountable under the Engineering Profession Act."
+    q: "What professional registrations does Touch Teqniques hold?",
+    a: "We are registered with the SAQCC Fire Industry under registration number DGS15/0130 and are a Level 1 B-BBEE contributor. Our team holds demonstrated competence in functional safety per IEC 61511 and IEC 61508 and in hazardous area classification. Where a project requires sign-off by a professionally registered person, we confirm that requirement during scoping and make sure it is met."
   },
   {
     q: "Do you use subcontractors for your project work?",
@@ -567,7 +567,7 @@ export default function AboutPage() {
               transition={{ delay: 0.1 }}
               className="text-3xl md:text-5xl font-black uppercase tracking-tight"
             >
-              Registered, Qualified, and Accountable
+              Qualified, Competent, and Accountable
             </motion.h2>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -576,9 +576,9 @@ export default function AboutPage() {
               transition={{ delay: 0.2 }}
               className="max-w-4xl mx-auto text-slate-300 text-lg leading-relaxed font-medium mt-8"
             >
-              Professional registration is not a marketing badge. It is a legal and ethical commitment that underpins the credibility of every engineering deliverable we produce. When a registered professional signs off on a design, a classification, or a commissioning record, they are taking personal responsibility for the technical content and its compliance with the applicable standards.
+              Competence is not a marketing badge. It is the commitment that underpins the credibility of every engineering deliverable we produce. When we sign off on a design, a classification, or a commissioning record, we take responsibility for the technical content and its compliance with the applicable standards.
               <br /><br />
-              At Touch Teqniques Engineering, our work is overseen by professionals registered with the Engineering Council of South Africa (ECSA). This registration is a requirement under the Engineering Profession Act and provides our clients with the assurance that their engineering is being conducted by individuals who meet the qualifications, competence, and ethical standards defined by the profession.
+              At Touch Teqniques Engineering, our work is carried out against the standards that govern it, including SANS 10108, the IEC 60079 series, IEC 61511, and IEC 61508. We are registered with the SAQCC Fire Industry, and where a project requires sign-off by a professionally registered person, we confirm that requirement during scoping and make sure it is met.
             </motion.p>
           </div>
 

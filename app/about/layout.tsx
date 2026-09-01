@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     'industrial engineering',
     'South Africa',
     'SADC',
-    'ECSA registered',
+    'SAQCC Fire registered',
     'functional safety',
   ],
   authors: [{ name: 'Touch Teqniques Engineering Services' }],

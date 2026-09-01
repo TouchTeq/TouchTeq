@@ -16,7 +16,7 @@ import { updateBusinessProfile, sendTestEmail } from '@/lib/settings/actions';
 import { motion, AnimatePresence } from 'motion/react';
 
 const DEFAULT_PERSONAL_SIGNATURE = `Kind regards,
-Thabo Matona | Pr Tech Eng (Elec)
+Thabo Matona
 Founder & Principal Engineer
 Touch Teqniques Engineering Services
 T: +27 72 552 2110
