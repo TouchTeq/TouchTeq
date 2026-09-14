@@ -205,7 +205,7 @@ export default function Footer() {
               </ul>
               <div className="relative w-32 h-32 bg-white p-2 rounded-sm shadow-xl">
                 <Image
-                  src="/bbbee.jpeg"
+                  src="/B-BBEE_LEVEL_1.png"
                   alt="B-BBEE Level 1"
                   width={128}
                   height={128}
