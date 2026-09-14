@@ -53,27 +53,6 @@ const processSteps = [
   },
 ];
 
-const equipment = [
-  {
-    model: 'HSIN150A',
-    title: 'Dry-block temperature calibrator',
-    image: '/calibration-equipment/hsin150a-dry-block-temperature-calibrator.jpg',
-    link: 'https://www.hsincalibrator.com/product/1-3/',
-  },
-  {
-    model: 'HSIN613',
-    title: 'Portable pneumatic pressure test pump',
-    image: '/calibration-equipment/hsin613-portable-pressure-test-pump.png',
-    link: 'https://www.hsincalibrator.com/product/5/',
-  },
-  {
-    model: 'HSIN600-9',
-    title: 'Four-port pressure calibration table',
-    image: '/calibration-equipment/hsin600-9-four-port-pressure-table.jpg',
-    link: 'https://www.hsincalibrator.com/product/1-5/',
-  },
-];
-
 const faqs = [
   {
     question: 'How often should industrial instruments be calibrated?',
@@ -378,25 +357,8 @@ export default function IndustrialInstrumentCalibrationProcessGuidePage() {
               <div className="mt-12 border border-slate-200 bg-slate-50 p-6 md:p-8">
                 <p className="text-xs font-black uppercase tracking-[0.24em] text-orange-500">Equipment purchased for the new service</p>
                 <p className="mt-4 text-sm font-medium leading-relaxed text-slate-600">
-                  Touch Teqniques has purchased the three HSIN models below. These tools support the developing temperature and pressure offering, but equipment ownership alone does not establish a published service range, measurement uncertainty or metrological traceability. Those depend on the complete reference setup, procedure and supporting records.
+                  The developing temperature and pressure offering is supported by suitable reference tools, but equipment ownership alone does not establish a published service range, measurement uncertainty or metrological traceability. Those depend on the complete reference setup, procedure and supporting records.
                 </p>
-                <div className="mt-7 grid gap-px overflow-hidden border border-slate-200 bg-slate-200 sm:grid-cols-3">
-                  {equipment.map((item) => (
-                    <a
-                      key={item.model}
-                      href={item.link}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="group bg-white p-5 transition-colors hover:bg-orange-50"
-                    >
-                      <div className="relative aspect-square">
-                        <Image src={item.image} alt={`${item.model} ${item.title}`} fill sizes="(max-width: 640px) 100vw, 240px" className="object-contain" />
-                      </div>
-                      <p className="mt-4 font-mono text-xs font-black uppercase tracking-[0.16em] text-orange-600">{item.model}</p>
-                      <p className="mt-2 text-sm font-black uppercase leading-snug text-[#1A2B4C]">{item.title}</p>
-                    </a>
-                  ))}
-                </div>
               </div>
             </section>
 
