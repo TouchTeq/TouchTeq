@@ -17,4 +17,4 @@ export function openMap(address: string): void {
   window.open(getMapUrl(address), '_blank', 'noopener,noreferrer');
 }
 
-export const COMPANY_ADDRESS = '91 Sir George Grey St, Horizon, Roodepoort, 1724';
+export const COMPANY_ADDRESS = '91 Sir George Grey St, Horison, Roodepoort, 1724';

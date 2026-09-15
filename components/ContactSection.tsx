@@ -272,7 +272,7 @@ export default function ContactSection() {
                     </p>
                     <button onClick={() => openMap(COMPANY_ADDRESS)} className="text-[#1A2B4C] font-black uppercase text-sm leading-tight hover:text-orange-500 transition-colors text-left">
                       91 Sir George Grey St <br />
-                      Horizon, Roodepoort, 1724
+                      Horison, Roodepoort, 1724
                     </button>
                   </div>
 

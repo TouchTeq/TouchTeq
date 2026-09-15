@@ -108,7 +108,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
               address: {
                 '@type': 'PostalAddress',
                 streetAddress: '91 Sir George Grey St',
-                addressLocality: 'Horizon, Roodepoort',
+                addressLocality: 'Horison, Roodepoort',
                 addressRegion: 'Gauteng',
                 postalCode: '1724',
                 addressCountry: 'ZA',

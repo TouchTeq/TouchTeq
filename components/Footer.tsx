@@ -113,7 +113,7 @@ export default function Footer() {
                     onClick={() => openMap(COMPANY_ADDRESS)}
                     className="text-slate-400 text-sm font-medium group-hover:text-white transition-colors text-left"
                   >
-                    91 Sir George Grey St<br />Horizon, Roodepoort, JHB. 1724
+                    91 Sir George Grey St<br />Horison, Roodepoort, JHB. 1724
                   </button>
                 </li>
                 <li className="flex items-center space-x-4 group">

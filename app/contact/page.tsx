@@ -359,10 +359,10 @@ export default function ContactPage() {
         logo="https://www.touchteq.co.za/touch-teq-logo-wordmark.jpeg"
         description="Specialist industrial engineering firm delivering fire and gas detection, control and instrumentation, and electrical engineering services across Southern Africa."
         address={{
-          streetAddress: '787 16th Rd',
-          addressLocality: 'Midrand',
+          streetAddress: '91 Sir George Grey St',
+          addressLocality: 'Horison, Roodepoort',
           addressRegion: 'Gauteng',
-          postalCode: '1685',
+          postalCode: '1724',
           addressCountry: 'ZA'
         }}
         contactPoint={{
@@ -372,7 +372,7 @@ export default function ContactPage() {
           availableLanguage: ['English']
         }}
         sameAs={[
-          'https://www.linkedin.com/company/touch-teq-engineering'
+          'https://www.linkedin.com/company/touch-teqniques-engineering-services/'
         ]}
       />
       <Header />
@@ -566,7 +566,7 @@ export default function ContactPage() {
                   <MapPin className="text-[#1A2B4C] group-hover:text-white transition-colors" size={24} />
                 </motion.div>
                 <h3 className="text-[#1A2B4C] font-black text-base md:text-lg mb-4 uppercase tracking-normal">Our Head Office</h3>
-                <p className="text-slate-500 text-xs md:text-sm leading-relaxed mb-6">91 Sir George Grey St, Horizon, Roodepoort, 1724, South Africa.</p>
+                <p className="text-slate-500 text-xs md:text-sm leading-relaxed mb-6">91 Sir George Grey St, Horison, Roodepoort, 1724, South Africa.</p>
                 <button onClick={() => openMap(COMPANY_ADDRESS)} className="flex items-center text-orange-500 font-black text-sm group/link">
                   <span>OPEN IN MAPS</span>
                   <ArrowUpRight size={14} className="ml-1 group-hover/link:translate-x-1 group-hover/link:-translate-y-1 transition-transform" />
