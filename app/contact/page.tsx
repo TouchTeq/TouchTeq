@@ -8,6 +8,7 @@ import {
   ArrowUpRight
 } from 'lucide-react';
 import Link from 'next/link';
+import { COMPANY_LEGAL_NAME, COMPANY_REGISTRATION_NUMBER, COMPANY_VAT_NUMBER, COMPANY_REGISTERED_ADDRESS, COMPANY_STREET_ADDRESS } from '@/lib/company-legal';
 import Image from 'next/image';
 import { useState, useRef, useEffect } from 'react';
 import Header from '@/components/Header';
@@ -359,7 +360,7 @@ export default function ContactPage() {
         logo="https://www.touchteq.co.za/touch-teq-logo-wordmark.jpeg"
         description="Specialist industrial engineering firm delivering fire and gas detection, control and instrumentation, and electrical engineering services across Southern Africa."
         address={{
-          streetAddress: '91 Sir George Grey St',
+          streetAddress: COMPANY_STREET_ADDRESS,
           addressLocality: 'Horison, Roodepoort',
           addressRegion: 'Gauteng',
           postalCode: '1724',
@@ -566,7 +567,12 @@ export default function ContactPage() {
                   <MapPin className="text-[#1A2B4C] group-hover:text-white transition-colors" size={24} />
                 </motion.div>
                 <h3 className="text-[#1A2B4C] font-black text-base md:text-lg mb-4 uppercase tracking-normal">Our Head Office</h3>
-                <p className="text-slate-500 text-xs md:text-sm leading-relaxed mb-6">91 Sir George Grey St, Horison, Roodepoort, 1724, South Africa.</p>
+                <p className="text-slate-500 text-xs md:text-sm leading-relaxed mb-6">
+                  {COMPANY_LEGAL_NAME}<br />
+                  Registration Number {COMPANY_REGISTRATION_NUMBER}<br />
+                  VAT Number {COMPANY_VAT_NUMBER}<br />
+                  {COMPANY_REGISTERED_ADDRESS}
+                </p>
                 <button onClick={() => openMap(COMPANY_ADDRESS)} className="flex items-center text-orange-500 font-black text-sm group/link">
                   <span>OPEN IN MAPS</span>
                   <ArrowUpRight size={14} className="ml-1 group-hover/link:translate-x-1 group-hover/link:-translate-y-1 transition-transform" />
@@ -937,17 +943,27 @@ export default function ContactPage() {
                   transition={{ delay: 0.9 }}
                   className="flex flex-col md:flex-row items-center justify-between gap-8 pt-4"
                 >
-                  <label className="flex items-center gap-3 cursor-pointer group">
-                    <div 
-                      onClick={() => setAgreed(!agreed)}
-                      className={`w-6 h-6 border-2 flex items-center justify-center transition-all ${agreed ? 'bg-orange-500 border-orange-500' : 'border-slate-200 group-hover:border-orange-300'}`}
-                    >
-                      {agreed && <Check size={14} className="text-white" />}
+                  <div className="flex items-center gap-3">
+                    <input
+                      id="rfq-agreement"
+                      type="checkbox"
+                      checked={agreed}
+                      onChange={(event) => setAgreed(event.target.checked)}
+                      aria-labelledby="rfq-agreement-text"
+                      required
+                      className="h-6 w-6 shrink-0 cursor-pointer accent-orange-600"
+                    />
+                    <div id="rfq-agreement-text" className="text-slate-500 text-sm font-medium">
+                      <label htmlFor="rfq-agreement">I accept the</label>{' '}
+                      <Link href="/terms" target="_blank" rel="noopener noreferrer" className="text-orange-700 underline hover:text-orange-900">
+                        Website Terms of Service
+                      </Link>{' '}
+                      and{' '}
+                      <Link href="/privacy" target="_blank" rel="noopener noreferrer" className="text-orange-700 underline hover:text-orange-900">
+                        Privacy Policy
+                      </Link>.
                     </div>
-                    <span className="text-slate-500 text-sm font-medium">
-                      Accept terms and conditions from Touch Teqniques Engineering.
-                    </span>
-                  </label>
+                  </div>
                   <button 
                     type="submit" 
                     disabled={isSubmitting}

@@ -6,11 +6,12 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
 import Link from 'next/link';
+import { COMPANY_LEGAL_NAME, COMPANY_REGISTRATION_NUMBER, COMPANY_VAT_NUMBER, COMPANY_REGISTERED_ADDRESS } from '@/lib/company-legal';
 
 const sections = [
   {
     title: 'Who We Are',
-    content: `This website is operated by Touch Teqniques Engineering Services, trading as Touch Teqniques Engineering, a fire and gas detection and control & instrumentation engineering firm based in Johannesburg, South Africa.\n\nIf you have any questions about this policy, contact us at info@touchteq.co.za.`,
+    content: `This website is operated by ${COMPANY_LEGAL_NAME}, trading as Touch Teqniques Engineering. Registration Number ${COMPANY_REGISTRATION_NUMBER}. VAT Number ${COMPANY_VAT_NUMBER}. Address: ${COMPANY_REGISTERED_ADDRESS}.\n\nIf you have any questions about this policy, contact us at info@touchteq.co.za.`,
     icon: FileText
   },
   {

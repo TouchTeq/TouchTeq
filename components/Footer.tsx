@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { COMPANY_LEGAL_NAME, COMPANY_REGISTRATION_NUMBER, COMPANY_VAT_NUMBER, COMPANY_REGISTERED_ADDRESS, SALES_TERMS_TITLE, SALES_TERMS_PDF } from '@/lib/company-legal';
 import { openMap, COMPANY_ADDRESS } from '@/lib/maps';
 
 export default function Footer() {
@@ -113,7 +114,7 @@ export default function Footer() {
                     onClick={() => openMap(COMPANY_ADDRESS)}
                     className="text-slate-400 text-sm font-medium group-hover:text-white transition-colors text-left"
                   >
-                    91 Sir George Grey St<br />Horison, Roodepoort, JHB. 1724
+                    {COMPANY_REGISTERED_ADDRESS}
                   </button>
                 </li>
                 <li className="flex items-center space-x-4 group">
@@ -190,6 +191,11 @@ export default function Footer() {
               className="space-y-8"
             >
               <h4 className="text-orange-500 font-black text-xs uppercase tracking-[0.3em]">Registrations</h4>
+              <p className="text-slate-400 text-sm leading-relaxed">
+                {COMPANY_LEGAL_NAME}<br />
+                Registration Number {COMPANY_REGISTRATION_NUMBER}<br />
+                VAT Number {COMPANY_VAT_NUMBER}
+              </p>
               <ul className="space-y-4 mb-8">
                 {[
                   'SAQCC Fire Industry: DGS15/0130',
@@ -230,7 +236,7 @@ export default function Footer() {
                 Copyright © {new Date().getFullYear()} Touch Teqniques Engineering. All Rights Reserved. A <Link href="https://www.kreativereflow.com/" target="_blank" className="text-orange-500 hover:underline">Kreative Reflow</Link> Design.
               </p>
             </div>
-            <div className="flex space-x-8">
+            <div className="flex flex-wrap justify-center gap-x-8 gap-y-3">
               <Link
                 href="/privacy"
                 className="text-slate-500 text-[10px] font-bold uppercase tracking-widest hover:text-white transition-colors"
@@ -243,6 +249,9 @@ export default function Footer() {
               >
                 Terms of Service
               </Link>
+              <a href={SALES_TERMS_PDF} className="text-slate-500 text-[10px] font-bold uppercase tracking-widest hover:text-white transition-colors">
+                {SALES_TERMS_TITLE} (PDF)
+              </a>
             </div>
           </div>
         </div>
