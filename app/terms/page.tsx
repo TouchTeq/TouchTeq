@@ -6,11 +6,12 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
 import Link from 'next/link';
+import { COMPANY_LEGAL_NAME, COMPANY_REGISTRATION_NUMBER, COMPANY_VAT_NUMBER, COMPANY_REGISTERED_ADDRESS, SALES_TERMS_TITLE, SALES_TERMS_PDF } from '@/lib/company-legal';
 
 const sections = [
   {
     title: 'Who We Are',
-    content: `This website is operated by Touch Teqniques Engineering Services, trading as Touch Teqniques Engineering, Johannesburg, South Africa. By accessing or using this website you agree to these terms.`,
+    content: `This website is operated by ${COMPANY_LEGAL_NAME}, trading as Touch Teqniques Engineering. Registration Number ${COMPANY_REGISTRATION_NUMBER}. VAT Number ${COMPANY_VAT_NUMBER}. Address: ${COMPANY_REGISTERED_ADDRESS}. By accessing or using this website you agree to these terms.`,
     icon: Globe
   },
   {
@@ -20,17 +21,18 @@ const sections = [
   },
   {
     title: 'Enquiries and Contact Forms',
-    content: `Submitting an enquiry through our contact form, risk assessment tool, or any other form on this website does not constitute a formal contract, binding agreement, or commitment of any kind by either party. A formal engagement begins only when a signed quotation or written agreement has been issued and accepted.`,
+    pdf: true,
+    content: `Submitting an enquiry does not create a contract. Orders and engagements are governed by the applicable quotation, agreement, and commercial terms.`,
     icon: FileText
   },
   {
     title: 'Intellectual Property',
-    content: `All content on this website, including text, articles, technical guides, downloadable resources, graphics, and the Touch Teqniques Engineering name and logo, is the intellectual property of Touch Teqniques Engineering Services and is protected under applicable South African law.\n\nYou may share links to our content and reference our articles with appropriate attribution. You may not reproduce, republish, or repurpose our content for commercial use without prior written consent.`,
+    content: `All content on this website, including text, articles, technical guides, downloadable resources, graphics, and the Touch Teqniques Engineering name and logo, is the intellectual property of ${COMPANY_LEGAL_NAME} and is protected under applicable South African law.\n\nYou may share links to our content and reference our articles with appropriate attribution. You may not reproduce, republish, or repurpose our content for commercial use without prior written consent.`,
     icon: Scale
   },
   {
     title: 'Disclaimer, Important',
-    content: `The information, articles, technical guides, risk assessment tools, checklists, and downloadable resources published on this website are provided for general informational purposes only. They are intended to educate and inform, not to serve as professional engineering advice.\n\nNothing on this website constitutes a substitute for qualified engineering assessment, design, or consultation.\n\nFire and gas detection systems, hazardous area classifications, functional safety assessments, SIL determinations, and related engineering activities are safety-critical by nature. They must be designed, assessed, and commissioned by a suitably qualified and experienced engineer in accordance with applicable standards including but not limited to IEC 61511, IEC 60079, and SANS regulations.\n\nTouch Teqniques Engineering Services accepts no liability for any loss, damage, injury, or consequence, direct or indirect, arising from decisions made or actions taken based solely on information obtained from this website.\n\nIf you require professional engineering advice, please contact us directly to discuss your specific requirements.`,
+    content: `The information, articles, technical guides, risk assessment tools, checklists, and downloadable resources published on this website are provided for general informational purposes only. They are intended to educate and inform, not to serve as professional engineering advice.\n\nNothing on this website constitutes a substitute for qualified engineering assessment, design, or consultation.\n\nFire and gas detection systems, hazardous area classifications, functional safety assessments, SIL determinations, and related engineering activities are safety-critical by nature. They must be designed, assessed, and commissioned by a suitably qualified and experienced engineer in accordance with applicable standards including but not limited to IEC 61511, IEC 60079, and SANS regulations.\n\n${COMPANY_LEGAL_NAME} accepts no liability for any loss, damage, injury, or consequence, direct or indirect, arising from decisions made or actions taken based solely on information obtained from this website.\n\nIf you require professional engineering advice, please contact us directly to discuss your specific requirements.`,
     icon: AlertTriangle,
     isWarning: true
   },
@@ -41,7 +43,7 @@ const sections = [
   },
   {
     title: 'Limitation of Liability',
-    content: `To the maximum extent permitted by South African law, Touch Teqniques Engineering Services shall not be liable for any indirect, incidental, or consequential damages arising from your use of or inability to use this website or its content.`,
+    content: `To the maximum extent permitted by South African law, ${COMPANY_LEGAL_NAME} shall not be liable for any indirect, incidental, or consequential damages arising from your use of or inability to use this website or its content.`,
     icon: AlertTriangle
   },
   {
@@ -105,6 +107,13 @@ export default function TermsPage() {
                 </h2>
                 <div className="text-slate-600 text-sm leading-relaxed font-medium whitespace-pre-line">
                   {section.content}
+                  {section.pdf && (
+                    <p className="mt-3">
+                      <a href={SALES_TERMS_PDF} className="font-bold text-orange-700 underline hover:text-orange-900">
+                        Download the {SALES_TERMS_TITLE} (PDF)
+                      </a>
+                    </p>
+                  )}
                 </div>
               </motion.div>
             ))}
@@ -131,7 +140,7 @@ export default function TermsPage() {
                   For any questions about these terms or to discuss your requirements:
                 </p>
                 <div className="mt-3 space-y-1">
-                  <p className="text-white text-sm font-medium">Touch Teqniques Engineering Services</p>
+                  <p className="text-white text-sm font-medium">{COMPANY_LEGAL_NAME}</p>
                   <p className="text-slate-400 text-sm">Johannesburg, South Africa</p>
                   <a href="mailto:info@touchteq.co.za" className="text-orange-500 text-sm font-medium hover:underline">
                     info@touchteq.co.za

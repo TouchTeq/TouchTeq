@@ -28,10 +28,10 @@ export default function Home() {
         logo="https://www.touchteq.co.za/touch-teq-logo-wordmark.jpeg"
         description="Specialist industrial engineering firm delivering fire and gas detection, control and instrumentation, and electrical engineering services across Southern Africa."
         address={{
-          streetAddress: '787 16th Rd',
-          addressLocality: 'Midrand',
+          streetAddress: '91 Sir George Grey St',
+          addressLocality: 'Horison, Roodepoort',
           addressRegion: 'Gauteng',
-          postalCode: '1685',
+          postalCode: '1724',
           addressCountry: 'ZA'
         }}
         contactPoint={{
@@ -41,7 +41,7 @@ export default function Home() {
           availableLanguage: ['English']
         }}
         sameAs={[
-          'https://www.linkedin.com/company/touch-teq-engineering'
+          'https://www.linkedin.com/company/touch-teqniques-engineering-services/'
         ]}
       />
       {/* Main Content Wrapper */}
