@@ -11,7 +11,7 @@ import { COMPANY_LEGAL_NAME, COMPANY_REGISTRATION_NUMBER, COMPANY_VAT_NUMBER, CO
 const sections = [
   {
     title: 'Who We Are',
-    content: `This website is operated by ${COMPANY_LEGAL_NAME}, trading as Touch Teqniques Engineering. Registration Number ${COMPANY_REGISTRATION_NUMBER}. VAT Number ${COMPANY_VAT_NUMBER}. Address: ${COMPANY_REGISTERED_ADDRESS}.\n\nIf you have any questions about this policy, contact us at info@touchteq.co.za.`,
+    content: `This website is operated by ${COMPANY_LEGAL_NAME} (Registration No. ${COMPANY_REGISTRATION_NUMBER}), trading as Touch Teqniques Engineering, located at ${COMPANY_REGISTERED_ADDRESS}. VAT Number ${COMPANY_VAT_NUMBER}.\n\nFor privacy queries or POPIA requests, contact our Information Officer, Thabo Matona, at info@touchteq.co.za.`,
     icon: FileText
   },
   {
@@ -21,12 +21,12 @@ const sections = [
   },
   {
     title: 'Why We Collect It',
-    content: `• To respond to your enquiry\n• To send you the resource or information you requested\n• To send our newsletter if you subscribed (you can unsubscribe at any time)\n• To follow up on your risk assessment results if you requested contact\n\nWe do not use your information for any purpose beyond what you submitted it for.`,
+    content: `• To respond to your enquiry\n• To send you the resource or information you requested\n• To send our newsletter if you subscribed (you can unsubscribe at any time)\n• To follow up on your risk assessment results if you requested contact\n\nWhen an enquiry progresses into a quotation, order, or credit application, we also use the information as described under Third Party Services.`,
     icon: FileText
   },
   {
     title: 'Third Party Services',
-    content: `We use the following trusted third party services to operate this website. Each has its own privacy policy governing how they handle data:\n\nGoogle Analytics 4: collects anonymous usage data (pages visited, time on site, general location) to help us understand how the website is used. No personally identifiable information is shared with Google.\n\nBrevo: our email delivery platform. When you submit a form, your name and email are stored in Brevo to enable us to respond to you.\n\nCloudflare Turnstile: a spam protection service that runs silently in the background on our forms.\n\nWe do not sell, rent, or share your personal information with any other third parties.`,
+    content: `We use the following trusted third party services to operate this website. Each has its own privacy policy governing how they handle data:\n\nGoogle Analytics 4: collects anonymous usage data (pages visited, time on site, general location) to help us understand how the website is used. No personally identifiable information is shared with Google.\n\nBrevo: our email delivery platform. When you submit a form, your name and email are stored in Brevo to enable us to respond to you.\n\nCloudflare Turnstile: a spam protection service that runs silently in the background on our forms.\n\nWe do not sell or rent personal information.\n\nIf your enquiry progresses into a quotation, order, or credit application, we also process personal information under the applicable commercial terms and, where relevant, the Credit Facilities Application. Where necessary, we may disclose information to registered credit bureaus, auditors, financiers, insurers, or legal advisers.\n\nOur service providers (Google, Brevo, and Cloudflare) may process or store personal information outside South Africa, subject to appropriate data protection safeguards in line with POPIA.`,
     icon: Shield
   },
   {
@@ -41,7 +41,7 @@ const sections = [
   },
   {
     title: 'Your Rights Under POPIA',
-    content: `Under the Protection of Personal Information Act (POPIA) you have the right to:\n\n• Know what personal information we hold about you\n• Request correction of inaccurate information\n• Request deletion of your personal information\n• Object to the processing of your personal information\n• Lodge a complaint with the Information Regulator of South Africa at www.inforegulator.org.za\n\nTo exercise any of these rights, email us at info@touchteq.co.za. We will respond within 30 days.`,
+    content: `Under the Protection of Personal Information Act (POPIA) you have the right to:\n\n• Know what personal information we hold about you\n• Request correction of inaccurate information\n• Request deletion of your personal information\n• Object to the processing of your personal information\n• Lodge a complaint with the Information Regulator of South Africa at www.inforegulator.org.za\n\nTo exercise any of these rights, email our Information Officer at info@touchteq.co.za. We will respond within 30 days.`,
     icon: Lock
   },
   {
@@ -75,7 +75,7 @@ export default function PrivacyPage() {
               Privacy Policy
             </h1>
             <p className="text-slate-500 text-sm font-medium">
-              Last updated: March 2026
+              Last updated: November 2026
             </p>
           </motion.div>
         </section>
